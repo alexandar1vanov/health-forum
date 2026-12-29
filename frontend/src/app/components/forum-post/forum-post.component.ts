@@ -2,7 +2,7 @@ import {Component, DestroyRef, ElementRef, inject, OnDestroy, OnInit, ViewChild}
 import {ForumPostService} from '../../services/forum-post.service';
 import {catchError, map, Observable, of, Subject, switchMap, takeUntil, tap} from 'rxjs';
 import {ForumPostResponse} from '../../models/ForumPostResponse';
-import {AsyncPipe, DatePipe} from '@angular/common';
+import {AsyncPipe, DatePipe, DecimalPipe} from '@angular/common';
 import {ActivatedRoute, Router, RouterLink, RouterLinkActive} from '@angular/router';
 import {MatMenuModule} from '@angular/material/menu';
 import {MatIconModule} from '@angular/material/icon';
@@ -25,6 +25,7 @@ import {ToastrService} from 'ngx-toastr';
   imports: [
     AsyncPipe,
     DatePipe,
+    DecimalPipe,
     RouterLink,
     RouterLinkActive,
     MatMenuModule,

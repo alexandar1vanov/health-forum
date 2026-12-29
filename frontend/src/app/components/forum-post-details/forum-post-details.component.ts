@@ -1,5 +1,5 @@
 import {Component, DestroyRef, inject, NgZone, OnInit} from '@angular/core';
-import {AsyncPipe, DatePipe} from "@angular/common";
+import {AsyncPipe, DatePipe, DecimalPipe} from "@angular/common";
 import {ForumPostResponse} from '../../models/ForumPostResponse';
 import {ForumPostService} from '../../services/forum-post.service';
 import {ActivatedRoute, Router, RouterOutlet} from '@angular/router';
@@ -26,6 +26,7 @@ import {ToastrService} from 'ngx-toastr';
   selector: 'app-forum-post-details',
   imports: [
     DatePipe,
+    DecimalPipe,
     AsyncPipe,
     SidebarComponent,
     UserPostsComponent,

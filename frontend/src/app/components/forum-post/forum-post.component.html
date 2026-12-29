@@ -28,7 +28,7 @@
                   [ngModel]="getRating(post.id)"
                   (ngModelChange)="submitRating(post.id,$event)"
                 ></p-rating>
-                <span class="post-rating">{{ post.rating }}</span>
+                <span class="post-rating">{{ post.rating | number: '1.0-2' }}</span>
               </div>
             </div>
             <div class="time">
